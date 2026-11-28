@@ -1,7 +1,7 @@
 {
   "name": "aitmad-whatsapp-bot",
   "version": "1.0.0",
-  "description": "Aitmad WhatsApp Bot powered by Baileys",
+  "description": "Aitmad WhatsApp Bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
@@ -9,6 +9,7 @@
   "dependencies": {
     "@whiskeysockets/baileys": "7.0.0-rc14",
     "axios": "^1.6.0",
+    "express": "^4.21.2",
     "pino": "^9.6.0"
   }
 }
