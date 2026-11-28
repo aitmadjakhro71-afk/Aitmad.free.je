@@ -1,15 +1,17 @@
 {
-  "name": "aitmad-whatsapp-bot",
+  "name": "aitmad-bot",
   "version": "1.0.0",
-  "description": "Aitmad WhatsApp Bot",
+  "description": "Node.js service for Aitmad.free.je",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
   },
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "dependencies": {
-    "@whiskeysockets/baileys": "7.0.0-rc14",
-    "axios": "^1.6.0",
-    "express": "^4.21.2",
-    "pino": "^9.6.0"
+    "@whiskeysockets/baileys": "latest",
+    "express": "^4.19.2",
+    "pino": "^9.0.0"
   }
 }
